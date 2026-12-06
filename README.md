@@ -66,4 +66,3 @@ These are generic logic cells, not FPGA-specific LUT or DSP utilization figures.
 
 Functional RTL implementation, simulation and generic synthesis completed.
 
-No physical FPGA implementation or hardware validation has been performed yet.
