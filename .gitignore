@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Simulation
+*.vcd
+*.fst
+
+# Build files
+build/
+obj_dir/
+*.o
+*.out
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
